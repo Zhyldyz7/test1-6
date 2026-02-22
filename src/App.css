@@ -1,0 +1,141 @@
+.app-layout {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #f0f5ff 0, #ffffff 45%, #f9fafb 100%);
+}
+
+.app-header {
+  background: #001529;
+  padding-inline: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.app-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.app-header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+}
+
+.app-header-icon {
+  font-size: 26px;
+  color: #ffa940;
+}
+
+.app-header-subtitle {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.app-content {
+  padding: 24px 16px 40px;
+}
+
+.app-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
+  gap: 24px;
+}
+
+.app-section {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 20px 24px;
+  box-shadow:
+    0 12px 30px rgba(15, 23, 42, 0.05),
+    0 1px 0 rgba(15, 23, 42, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.todo-input-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.todo-list-wrapper {
+  margin-top: 4px;
+  max-height: 340px;
+  overflow: auto;
+}
+
+.products-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.products-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  height: 100%;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+.product-card .ant-card-cover {
+  overflow: hidden;
+}
+
+.product-card .ant-card-body {
+  padding: 16px;
+}
+
+.product-card .ant-card-meta-title {
+  margin-bottom: 8px;
+}
+
+.product-card .ant-card-actions {
+  padding: 12px;
+  background: #fafafa;
+}
+
+@media (max-width: 960px) {
+  .app-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .todo-list-wrapper {
+    max-height: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-header {
+    padding-inline: 16px;
+  }
+
+  .app-content {
+    padding-inline: 12px;
+  }
+}
